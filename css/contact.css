@@ -219,9 +219,7 @@ font-weight: 800;
 
 
 
-.office-box--green .office-box__icon{
-  background: rgba(31,216,95,.12);
-}
+
 
 .office-box--green h3{
   color:#D4A437;
@@ -237,9 +235,7 @@ font-weight: 800;
   color:#D4A437;
 }
 
-.office-box--blue .office-box__icon{
-  background: rgba(31,216,95,.12);
-}
+
 
 .office-box--blue strong{
   color:#D4A437;
@@ -701,3 +697,6 @@ font-weight: 800;
   background:#BE8F22;
   transform: translateY(-2px);
 }
+
+
+

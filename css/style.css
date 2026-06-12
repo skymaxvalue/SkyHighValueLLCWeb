@@ -1677,10 +1677,10 @@ border: 2px solid rgba(212,164,55,.20);
   .sky-nav__collapse {
     margin-top: 0.9rem;
     padding: 1rem 1rem 0.7rem;
-    border-radius: 1.2rem;
-    background: rgba(6, 10, 20, 0.94);
-    border: 1px solid rgba(51, 125, 222, 0.34);
-    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.42);
+    border-radius:  24px;
+    background:  #FFFDF8;
+    border: 1px solid #E5DCCB;
+    box-shadow: 0 20px 40px rgba(15,23,42,.08);
     backdrop-filter: blur(16px);
   }
 
@@ -1689,7 +1689,17 @@ border: 2px solid rgba(212,164,55,.20);
   }
 
   .sky-nav__list .nav-link {
-    padding: 0.72rem 0.65rem;
+
+     color: #0A2540;
+
+      font-weight: 600;
+
+     
+
+      border-radius: 12px;
+
+      transition: all .25s ease;
+    padding: 14px 18px;
   }
 
   .hero-slide {
