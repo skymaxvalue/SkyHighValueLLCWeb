@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Privacy Policy for the SkyHighValue website and services." name="description"/>
+<meta content="index, follow" name="robots"/>
+<title>Privacy Policy | SkyHighValue</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<style>
+
+    .privacy-page {
+      min-height: 100vh;
+      margin: 0;
+      color: #1E293B;
+      background: linear-gradient(180deg, #FFFDF8 0%, #F8F4EC 100%);
+      font-family: 'Source Sans Pro', sans-serif;
+    }
+    .privacy-main {
+      position: relative;
+      overflow: hidden;
+      padding: 145px 0 82px;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(212,164,55,.16), transparent 28rem),
+        linear-gradient(180deg, #FFFDF8 0%, #F8F4EC 100%);
+    }
+    .privacy-container {
+      width: min(100% - 2rem, 1240px);
+      margin-inline: auto;
+    }
+    .privacy-heading {
+      max-width: 900px;
+      margin: 0 0 2rem;
+      padding: 0 0 1.8rem;
+      border-bottom: 1px solid rgba(10,37,64,.14);
+      text-align: left;
+    }
+    .privacy-eyebrow {
+      display: inline-block;
+      margin-bottom: .8rem;
+      color: #B88A22;
+      font-size: .9rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .privacy-heading h1 {
+      margin: 0 0 .85rem;
+      color: #0A2540;
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      font-weight: 800;
+      letter-spacing: -.045em;
+      line-height: .98;
+    }
+    .privacy-heading h1 span { color: #D4A437; }
+    .privacy-meta {
+      margin: 0;
+      color: #64748B;
+      font-size: 1rem;
+    }
+    .privacy-intro {
+      max-width: 780px;
+      margin: 0 0 2rem;
+      color: #475569;
+      font-size: 1.15rem;
+      line-height: 1.7;
+    }
+    .privacy-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 285px;
+      gap: 1.5rem;
+      align-items: start;
+    }
+    .privacy-content {
+      grid-column: 1;
+      grid-row: 1;
+      min-width: 0;
+      padding: clamp(1.35rem, 3vw, 2.6rem);
+      border: 1px solid rgba(212,164,55,.22);
+      border-radius: 18px;
+      background: #FFFDF8;
+      box-shadow: 0 14px 35px rgba(15,23,42,.07);
+    }
+    .privacy-toc {
+      grid-column: 2;
+      grid-row: 1;
+      position: sticky;
+      top: 6.5rem;
+      padding: 1.25rem;
+      border: 1px solid rgba(212,164,55,.24);
+      border-radius: 16px;
+      background: #FFFDF8;
+      box-shadow: 0 10px 28px rgba(15,23,42,.06);
+    }
+    .privacy-toc h2 {
+      margin: 0 0 .9rem;
+      color: #0A2540;
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+    .privacy-toc ol {
+      display: grid;
+      gap: .25rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .privacy-toc a {
+      display: block;
+      padding: .5rem .6rem;
+      border-radius: 7px;
+      color: #475569;
+      font-size: .94rem;
+      line-height: 1.35;
+      text-decoration: none;
+      transition: color .2s ease, background .2s ease;
+    }
+    .privacy-toc a:hover,
+    .privacy-toc a.active {
+      color: #0A2540;
+      background: rgba(212,164,55,.13);
+    }
+    .privacy-content section { scroll-margin-top: 7rem; }
+    .privacy-content section + section {
+      margin-top: 2.3rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(10,37,64,.12);
+    }
+    .privacy-content h2 {
+      display: flex;
+      align-items: flex-start;
+      gap: .7rem;
+      margin: 0 0 1rem;
+      color: #0A2540;
+      font-size: clamp(1.45rem, 3vw, 1.9rem);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+    .privacy-content h2::before {
+      content: '';
+      flex: 0 0 4px;
+      width: 4px;
+      min-height: 1.3em;
+      border-radius: 4px;
+      background: #D4A437;
+    }
+    .privacy-content h3 {
+      margin: 1.5rem 0 .65rem;
+      color: #B88A22;
+      font-size: 1.18rem;
+      font-weight: 800;
+    }
+    .privacy-content p,
+    .privacy-content li {
+      color: #475569;
+      font-size: 1.02rem;
+      line-height: 1.75;
+    }
+    .privacy-content p { margin-bottom: .9rem; }
+    .privacy-content ul,
+    .privacy-content ol {
+      margin: .65rem 0 1rem;
+      padding-left: 1.35rem;
+    }
+    .privacy-content li + li { margin-top: .35rem; }
+    .privacy-table-wrap {
+      width: 100%;
+      margin: 1.2rem 0 1rem;
+      overflow-x: auto;
+      border: 1px solid rgba(10,37,64,.13);
+      border-radius: 10px;
+    }
+    .privacy-content table {
+      width: 100%;
+      min-width: 560px;
+      margin: 0;
+      border-collapse: collapse;
+      color: #475569;
+    }
+    .privacy-content th,
+    .privacy-content td {
+      padding: .85rem 1rem;
+      border-bottom: 1px solid rgba(10,37,64,.1);
+      text-align: left;
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .privacy-content th {
+      color: #0A2540;
+      background: #F5F1E8;
+      font-weight: 800;
+    }
+    .privacy-content tr:last-child td { border-bottom: 0; }
+    .privacy-content a {
+      color: #A87912;
+      font-weight: 600;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+    .privacy-content a:hover { color: #0A2540; }
+    .privacy-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      margin-top: 1.7rem;
+      color: #A87912;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .privacy-back-link:hover { color: #0A2540; }
+    .privacy-back-top {
+      position: fixed;
+      right: 1.2rem;
+      bottom: 1.2rem;
+      z-index: 20;
+      display: grid;
+      place-items: center;
+      width: 2.8rem;
+      height: 2.8rem;
+      border: 1px solid rgba(212,164,55,.55);
+      border-radius: 50%;
+      background: #FFFDF8;
+      color: #A87912;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(15,23,42,.14);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity .2s ease, transform .2s ease;
+    }
+    .privacy-back-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    .privacy-content a:focus-visible,
+    .privacy-toc a:focus-visible,
+    .privacy-back-link:focus-visible {
+      outline: 2px solid #D4A437;
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    @media (max-width: 900px) {
+      .privacy-layout { grid-template-columns: 1fr; }
+      .privacy-toc {
+        position: static;
+        grid-column: 1;
+        grid-row: 1;
+      }
+      .privacy-content {
+        grid-column: 1;
+        grid-row: 2;
+      }
+      .privacy-toc ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 575.98px) {
+      .privacy-main { padding: 112px 0 48px; }
+      .privacy-container { width: min(100% - 1.1rem, 1240px); }
+      .privacy-toc ol { grid-template-columns: 1fr; }
+      .privacy-content { border-radius: 12px; }
+      .privacy-content p,
+      .privacy-content li { font-size: .98rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+    @media print {
+      .privacy-page, .privacy-main { background: #fff !important; color: #111 !important; }
+      .privacy-heading h1, .privacy-content h2, .privacy-content h3 { color: #111 !important; }
+      .privacy-content, .privacy-toc { background: #fff !important; box-shadow: none !important; border: 1px solid #bbb !important; }
+      .privacy-content p, .privacy-content li, .privacy-meta { color: #222 !important; }
+      .privacy-toc, .privacy-back-link, .privacy-back-top, #navbar-container, #footer-container { display: none !important; }
+      .privacy-layout { display: block; }
+      a { color: #111 !important; text-decoration: underline !important; }
+    }
+
+</style>
+</head>
+<body class="privacy-page skyhighvalue-privacy">
+<div id="navbar-container"></div>
+<main class="privacy-main">
+<div class="privacy-container">
+<header class="privacy-heading" style="text-align:left; margin-left:0; margin-right:0;">
+<span class="privacy-eyebrow">Legal information</span>
+<h1>Privacy <span>Policy</span></h1>
+<p class="privacy-meta">Last updated: December 2, 2026 · SkyHighValue</p>
+</header>
+<div class="privacy-layout"><nav aria-label="Privacy Policy sections" class="privacy-toc"><h2>On this page</h2><ol><li><a href="#introduction">1. Introduction and scope</a></li><li><a href="#information-collected">2. Information we collect</a></li><li><a href="#use-and-legal-bases">3. How we use information</a></li><li><a href="#controller-processor">4. Controller vs. processor</a></li><li><a href="#sharing">5. How we share information</a></li><li><a href="#international-transfers">6. International transfers</a></li><li><a href="#retention-security">7. Retention and security</a></li><li><a href="#privacy-rights">8. Your privacy rights</a></li><li><a href="#other-information">9. Other important information</a></li></ol></nav><article class="privacy-content">
+<section id="introduction">
+<h2>1. Introduction and scope</h2>
+<p>This Privacy Policy explains how SkyHighValue ("we", "us" or "our"), collects, uses, shares and protects personal information when you visit www.skyhighvaluellc.com, use our services or contact us.</p>
+<p>This policy applies to the SkyHighValue website and the services provided by Skyhighvalue.</p>
+<p>We may collect information from website visitors, service users, customers, prospective customers and business contacts.</p>
+<ul><li>People who visit our websites.</li><li>People who create, manage or use an account.</li><li>People who contact us, request a demo or attend our events.</li></ul>
+<p>Customer Data that an organisation uploads to the Service is handled on that organisation’s instructions under our agreement. This policy does not cover third-party websites or services.</p>
+<p>By using our websites or services, you acknowledge the practices described in this policy.</p>
+</section>
+<section id="information-collected">
+<h2>2. Information we collect</h2>
+<p>We collect information you provide, information created when you use our services and information from services you connect.</p>
+<div class="privacy-table-wrap">
+<table>
+<thead><tr><th>Category</th><th>Examples</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Account and contact data</td><td>Name, work email, phone, job title, company and password</td><td>You or your organisation</td></tr>
+<tr><td>Billing data</td><td>Billing address, tax details and transaction history</td><td>You or our payment service provider</td></tr>
+<tr><td>Customer Data</td><td>Files, records, messages and other content you submit</td><td>You and authorised users</td></tr>
+<tr><td>Usage data</td><td>Pages viewed, features used, clicks and error logs</td><td>Collected automatically</td></tr>
+<tr><td>Device and connection data</td><td>IP address, browser, operating system and device details</td><td>Collected automatically</td></tr>
+<tr><td>Cookies and similar technologies</td><td>Session, preference and analytics cookies</td><td>Collected automatically; see Section 9</td></tr>
+<tr><td>Support and communications</td><td>Support requests, chats, call recordings where notified and survey answers</td><td>You</td></tr>
+<tr><td>Integration data</td><td>Information from apps you connect, such as SSO, CRM or storage tools</td><td>Services you authorise</td></tr>
+<tr><td>Marketing and business contact data</td><td>Event registrations, demo requests and business contact details</td><td>You or business partners</td></tr>
+</tbody>
+</table>
+</div>
+
+</section>
+<section id="use-and-legal-bases">
+<h2>3. How we use information and our legal bases</h2>
+<p>We use personal information to provide and manage our services, process payments, support users, send service updates, protect our systems, improve our services, send permitted marketing and meet legal obligations. Where GDPR applies, the legal bases are listed below.</p>
+<div class="privacy-table-wrap">
+<table>
+<thead><tr><th>Purpose</th><th>Legal basis (GDPR)</th></tr></thead>
+<tbody>
+<tr><td>Create accounts and provide the Service</td><td>Contract</td></tr>
+<tr><td>Handle payments, invoices and taxes</td><td>Contract; legal obligation</td></tr>
+<tr><td>Answer questions and provide support</td><td>Contract; legitimate interests</td></tr>
+<tr><td>Send service and account notices</td><td>Contract; legitimate interests</td></tr>
+<tr><td>Protect the Service and prevent fraud or misuse</td><td>Legitimate interests; legal obligation</td></tr>
+<tr><td>Understand usage and improve the Service</td><td>Legitimate interests</td></tr>
+<tr><td>Send marketing messages where permitted</td><td>Consent or legitimate interests</td></tr>
+<tr><td>Meet legal requirements and handle legal claims</td><td>Legal obligation; legitimate interests</td></tr>
+</tbody>
+</table>
+</div>
+<p>Where we rely on legitimate interests, you can object as described in Section 8.</p>
+<p>We do not sell personal information or use Customer Data for advertising. We do not make decisions with significant legal effects based only on automated processing.</p>
+</section>
+<section id="controller-processor">
+<h2>4. Our role: controller vs. processor</h2>
+<p>We decide how to use account, billing, website, usage and marketing information. In this role, we are the data controller.</p>
+<p>For Customer Data uploaded by an organisation, that organisation is usually the controller and we act as its service provider (processor). We handle that data only on the organisation’s documented instructions and under the applicable customer agreement.</p>
+<p>If your account belongs to an organisation, its administrator may access and manage your account and its content. Contact that organisation first with requests about its Customer Data.</p>
+</section>
+<section id="sharing">
+<h2>5. How we share information</h2>
+<p>We share personal information only when needed to provide our services, operate our business or meet legal requirements. We do not sell it.</p>
+<ul><li><strong>Service providers. </strong>Companies that host, store, secure, support or process payments for our services. They may use information only to provide services to us and are subject to appropriate contractual requirements.</li><li><strong>Your organisation. </strong>Your organisation’s administrators may access account and usage information.</li><li><strong>Connected services. </strong>Apps you choose to connect receive the information needed to work with them.</li><li><strong>Affiliates. </strong>Companies under common control with the relevant company.</li><li><strong>Business changes. </strong>Information may transfer as part of a merger, acquisition or sale.</li><li><strong>Legal and safety reasons. </strong>We may disclose information when required by law or to protect people, rights or property.</li><li><strong>With your permission. </strong>We may share information for another purpose if you agree.</li></ul>
+<p>We may share aggregated or de-identified information that cannot reasonably identify you.</p>
+</section>
+<section id="international-transfers">
+<h2>6. International data transfers</h2>
+<p>Information may be stored or processed in countries other than the country where you live. Data protection laws may differ between countries.</p>
+<p>Where required, we use appropriate safeguards to protect personal information transferred internationally, in accordance with applicable data protection laws.</p>
+<p>You may contact us using the details in Section 8 if you would like more information about international data transfers.</p>
+</section>
+<section id="retention-security">
+<h2>7. Data retention and security</h2>
+<h3>Retention</h3>
+<p>We keep personal information only for as long as necessary to provide our services, fulfil the purposes described in this policy, meet legal and regulatory requirements, resolve disputes and enforce our agreements.</p>
+<p>When information is no longer needed, we take steps to securely delete or anonymise it in line with our data-handling procedures. Copies may remain in routine backups for a limited period before being overwritten or deleted.</p>
+<h3>Security</h3>
+<p>We use appropriate administrative, technical and organisational safeguards to help protect personal information against unauthorised access, loss, misuse or alteration. No method of transmission or storage is completely secure, so we cannot guarantee absolute security.</p>
+</section>
+<section id="privacy-rights">
+<h2>8. Your privacy rights</h2>
+<p>Your privacy rights depend on where you live. They may include the right to access, correct or delete your information, receive a copy, limit or object to certain uses, withdraw consent and opt out of certain data uses.</p>
+<ul><li><strong>Access</strong> - Ask for a copy of your information.</li><li><strong>Correction</strong> - Ask us to correct inaccurate information.</li><li><strong>Deletion</strong> - Ask us to delete your information.</li><li><strong>Portability</strong> - Receive your information in a usable format.</li><li><strong>Restriction and objection</strong> - Ask us to limit or stop certain uses.</li><li><strong>Withdraw consent</strong> - Withdraw consent at any time.</li><li><strong>Opt out</strong> - Opt out of certain data uses where the law provides this right.</li><li><strong>Non-discrimination</strong> - We will not penalise you for exercising your rights.</li></ul>
+<p>You may also contact your local data protection authority where applicable law gives you that right.</p>
+<p>California residents and residents of other U.S. states may have additional rights under their local privacy laws.</p>
+
+<h3>How to exercise your rights</h3>
+<ol><li>Email the relevant privacy contact listed below. You may also update information in your account settings where that option is available.</li><li>We may ask you to verify your identity.</li><li>We will respond within the time required by applicable law.</li><li>If we cannot fulfil your request, we will explain why and tell you how to appeal, where available.</li></ol>
+
+</section>
+<section id="other-information">
+<h2>9. Other important information</h2>
+<h3>Cookies and tracking</h3>
+<p>Our websites and services may use cookies and similar technologies to support essential functions and, where enabled, improve functionality and understand usage. You can manage cookies through your browser settings. Where required by law, we provide appropriate choices before using non-essential cookies.</p>
+<h3>AI features</h3>
+<p>If any of our services include AI-powered features, we will explain how information is used to provide those features and apply the data-protection requirements relevant to that service.</p>
+<h3>Children's privacy</h3>
+<p>Our business services are not intended for children under 16, or the applicable age of digital consent. We do not knowingly collect children’s personal information. Contact us if you believe a child has provided information.</p>
+<h3>Changes to this policy</h3>
+<p>We may update this policy from time to time. We will post the latest version here and notify users about significant changes where required by law.</p>
+<h3>Privacy and general inquiries</h3>
+<p>For privacy-related requests, questions about this policy or general inquiries about SkyHighValue, contact us at <a href="mailto:getintouch@skyhighvalue.com">getintouch@skyhighvalue.com</a>.</p>
+
+</section>
+</article></div>
+<a class="privacy-back-link" href="index.html">← Back to website</a>
+</div>
+</main>
+<div id="footer-container"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/navbar.js"></script>
+<a aria-label="Back to top" class="privacy-back-top" href="#" title="Back to top">↑</a><script>
+    (() => {
+      const links = [...document.querySelectorAll('.privacy-toc a')];
+      const sections = links.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+      const backTop = document.querySelector('.privacy-back-top');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+            }
+          });
+        }, { rootMargin: '-18% 0px -68% 0px', threshold: 0 });
+        sections.forEach(section => observer.observe(section));
+      }
+      const updateBackTop = () => backTop.classList.toggle('visible', window.scrollY > 500);
+      window.addEventListener('scroll', updateBackTop, { passive: true });
+      updateBackTop();
+      backTop.addEventListener('click', event => { event.preventDefault(); window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+    })();
+</script></body>
+</html>
